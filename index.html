@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="الحَكَم - محكمة الذكاء الاصطناعي الشعبية المصرية. احكي مشكلتك واستلم حكم مضحك وذكي بالعامية المصرية">
-<meta name="keywords" content="محكمة, ذكاء اصطناعي, حكم, مصري, كوميدي, ترفيه, Gemini">
+<meta name="description" content="الحَكَم - محكمة الذكاء الاصطناعي الشعبية المصرية">
 <title>⚖️ الحَكَم - محكمة الذكاء الاصطناعي الشعبية</title>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MGBSH94T"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
@@ -136,7 +135,7 @@ textarea:focus{outline:none;border-color:#ffd700}
 <p><strong>س: بياناتي بتتسجل؟</strong></p>
 <p>ج: لأ، مفيش أي بيانات بتتخزن. اللي بتكتبه بيتم معالجته وبيمشي.</p>
 <p><strong>س: إيه الذكاء الاصطناعي اللي بتستخدموه؟</strong></p>
-<p>ج: بنستخدم Google Gemini 2.0 Flash، واحد من أحدث وأذكى نماذج الذكاء الاصطناعي.</p>
+<p>ج: بنستخدم Google Gemini 2.5 Flash، واحد من أحدث وأذكى نماذج الذكاء الاصطناعي.</p>
 <p><strong>س: أقدر أستخدم الموقع على الموبايل؟</strong></p>
 <p>ج: أيوه، الموقع متجاوب 100% مع كل الأجهزة.</p>
 <p><strong>س: لو الحكم مش عاجبني أعمل إيه؟</strong></p>
@@ -148,7 +147,7 @@ textarea:focus{outline:none;border-color:#ffd700}
 <div class="page-content">
 <h2>📞 اتصل بنا</h2>
 <p>نحن هنا لخدمتك! إذا كان لديك أي اقتراحات، مشاكل فنية، أو استفسارات حول موقع "الحَكَم"، لا تتردد في التواصل معنا.</p>
-<p><strong>البريد الإلكتروني:</strong> karemala753@gmail.com</p>
+<p><strong>البريد الإلكتروني:</strong> karemalaa753@gmail.com</p>
 <p><strong>ساعات الرد:</strong> نرد على جميع الاستفسارات خلال 24 ساعة.</p>
 <p>نقدر ملاحظاتك لأنها تساعدنا على تحسين تجربة المحكمة الشعبية وتقديم أحكام أكثر دقة ومرحاً!</p>
 </div>
@@ -181,7 +180,7 @@ textarea:focus{outline:none;border-color:#ffd700}
 <p><strong>7. حماية البيانات:</strong> جميع البيانات المرسلة تُنقل عبر اتصال مشفر (HTTPS) لضمان أمانها.</p>
 <p><strong>8. الأطفال:</strong> الموقع مخصص للبالغين. لا نجمع أي بيانات من القصر دون موافقة ولي الأمر.</p>
 <p><strong>9. التعديلات:</strong> قد نحدّث سياسة الخصوصية من وقت لآخر. سيتم إشعارك بأي تغييرات جوهرية عبر هذه الصفحة.</p>
-<p><strong>10. التواصل:</strong> لأي استفسار يتعلق بالخصوصية، يرجى استخدام صفحة "اتصل بنا" أو مراسلتنا على: karemala753@gmail.com</p>
+<p><strong>10. التواصل:</strong> لأي استفسار يتعلق بالخصوصية، يرجى استخدام صفحة "اتصل بنا" أو مراسلتنا على: karemalaa753@gmail.com</p>
 </div>
 </div>
 
@@ -211,7 +210,9 @@ document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
 document.querySelectorAll('.nav-btn').forEach(x=>x.classList.remove('active'));
 const pg=document.getElementById('page-'+p);
 if(pg)pg.classList.add('active');
-if(e&&e.target&&e.target.classList.contains('nav-btn'))e.target.classList.add('active');
+if(e&&e.target){
+if(e.target.classList.contains('nav-btn'))e.target.classList.add('active');
+}
 window.scrollTo({top:0,behavior:'smooth'});
 }catch(err){console.error('showPage error:',err);}
 }
@@ -281,4 +282,4 @@ function shareOn(p){const t=encodeURIComponent(getShareText());const u=encodeURI
 function copyVerdict(){navigator.clipboard.writeText(getShareText()).then(()=>alert('✅ تم النسخ!')).catch(()=>alert('❌ فشل'));}
 </script>
 </body>
-  </html>
+</html>
